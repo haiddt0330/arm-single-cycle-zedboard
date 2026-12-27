@@ -1,0 +1,9 @@
+/build/
+/verify/
+.Xil/
+*.log
+*.jou
+*.wdb
+*.bit
+*.str
+__pycache__/
